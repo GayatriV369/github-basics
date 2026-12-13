@@ -1,4 +1,15 @@
-# github-basics
-Learning Git basics
-My name is Gayatri
-I like to code
+# Git Practice
+
+My first Git repository, created while learning the basics
+for ESD, M.Tech CSE.
+
+## What I learned
+
+- The difference between Git and GitHub
+- Staging changes with `git add` before committing
+- Reading `git status` to work out what state things are in
+- Pushing to GitHub so work is backed up
+
+## Author
+
+Your Name — [GayatriV369](https://github.com/GayatriV369)
